@@ -1,6 +1,6 @@
 <div align="center">
   <p align="center">
-  <img src="banner1.jpg" alt="Banner" style="width=100%; height=200; object-fit:cover;">
+<img src="banner1.jpg" alt="Banner" width="100%"; height="210" style="object-fit:cover">
 
 </p>
 
