@@ -20,7 +20,6 @@
   <p>Student FullStack Developer & Informatics Technician</p>
 
   Focused on full stack development, databases, and system integration. Practical experience in process automation and technical support, complemented by personal projects built with <b>Python</b>, <b>TypeScript</b>, and <b>SQL</b>. Passionate about data analysis, scalable architecture, infrastructure, and developing solutions to streamline daily workflows.
-  <br><br>
   </div>
 
 </p>
