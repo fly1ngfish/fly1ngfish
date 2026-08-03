@@ -22,7 +22,7 @@
   Focused on full stack development, databases, and system integration. Practical experience in process automation and technical support, complemented by personal projects built with <b>Python</b>, <b>TypeScript</b>, and <b>SQL</b>. Passionate about data analysis, scalable architecture, infrastructure, and developing solutions to streamline daily workflows.
   <br><br>
   </div>
-  <img src="20260516_000850.jpg" align="right" width="220" style="margin-left: 20px; border-radius: 15px;">
+
 </p>
 
 <br clear="right">
