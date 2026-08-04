@@ -63,7 +63,7 @@
 
 <p align="right">
   <img src="rubberduck.png" align="left" width="350" style="margin-right: 10px;">
-  <img src="https://streak-stats.demolab.com?user=fly1ngfish&locale=pt-br&mode=daily&theme=dark&hide_border=false&border_radius=5&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff" height="170" />
+  <img src="https://streak-stats.demolab.com?user=fly1ngish&locale=pt-br&mode=daily&theme=dark&hide_border=false&border_radius=5&background=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff" height="170" />
   <br><br>
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=fly1ngfish&show_icons=true&theme=dark&hide_border=false&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff" height="170" />
 </p>
